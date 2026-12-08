@@ -14,7 +14,7 @@
 | Variant | ok | failed | timeout | time | edges | orthogonal | crossings | text overlaps | far labels | median area / graphviz |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | graphviz | 58 | 0 | 0 | 86 s | 1209 | 1108 | 471 | 8 | 4 (1%) | 1.00 |
-| smetana-ortho-local | 58 | 0 | 0 | 95 s | 1191 | 1123 | 467 | 0 | 11 (2%) | 1.00 |
+| smetana-ortho-local | 58 | 0 | 0 | 96 s | 1191 | 1123 | 467 | 0 | 12 (2%) | 0.99 |
 | smetana-ortho | 58 | 0 | 0 | 95 s | 1191 | 1123 | 467 | 0 | 31 (5%) | 1.00 |
 | smetana-release | 58 | 0 | 0 | 91 s | 1189 | 190 | 393 | 1 | 35 (6%) | 0.98 |
 
@@ -26,7 +26,7 @@ Sums are dominated by a few large diagrams. This counts diagrams instead.
 | --- | --- | --- | --- | --- |
 | smetana-ortho-local | crossings | 15 | 26 | 17 |
 | smetana-ortho-local | text overlaps | 8 | 50 | 0 |
-| smetana-ortho-local | far labels | 3 | 48 | 7 |
+| smetana-ortho-local | far labels | 3 | 47 | 8 |
 | smetana-ortho | crossings | 15 | 26 | 17 |
 | smetana-ortho | text overlaps | 8 | 50 | 0 |
 | smetana-ortho | far labels | 1 | 38 | 19 |
@@ -40,7 +40,7 @@ Sums are dominated by a few large diagrams. This counts diagrams instead.
 | --- | --- | --- | --- | --- |
 | smetana-ortho-local | crossings | 0 | 58 | 0 |
 | smetana-ortho-local | text overlaps | 0 | 58 | 0 |
-| smetana-ortho-local | far labels | 15 | 43 | 0 |
+| smetana-ortho-local | far labels | 16 | 42 | 0 |
 
 ## Per repository
 
@@ -99,6 +99,6 @@ Per variant: crossings / text overlaps / size.
 | inc_security_crypto/score/crypto/docs/architecture/provider_architecture.puml | 18 / 0 / 4364×1340 | 17 / 0 / 4218×1474 | 17 / 0 / 4218×1474 | 18 / 0 / 4218×1474 |
 | communication/score/memory/shared/design/redesign_proposal/assets/shared_memory_resource_hierarchy.puml | 2 / 0 / 3372×1948 | 1 / 0 / 3364×2068 | 1 / 0 / 3364×2068 | 0 / 0 / 3088×2068 |
 | communication/score/mw/com/rust/design/method_overview.puml | 0 / 0 / 439×582 | 0 / 0 / 459×582 | 0 / 0 / 459×582 | 0 / 0 / 459×582 |
-| tooling/bazel/rules/rules_score/docs/_assets/aou_forwarding_one_seooc.puml | 0 / 0 / 776×411 | 0 / 0 / 773×430 | 0 / 0 / 773×430 | 0 / 0 / 766×430 |
+| time/score/time/docs/detailed_design/_assets/architecture_layers.puml | 0 / 0 / 2027×901 | 0 / 0 / 2080×913 | 0 / 0 / 2080×913 | 0 / 0 / 2209×913 |
 
 All diagrams side by side: `../index.html`.
